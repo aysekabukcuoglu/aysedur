@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ayse Kabukcuoglu Dur — Economics, NC State University</title>
+<meta name="description" content="Ayse Kabukcuoglu Dur is an Associate Professor at North Carolina State University. Research in macroeconomics, international finance, and forecasting.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300..700;1,6..72,300..700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#191c1e;
+  --paper:#fbfcfc;
+  --gray:#68707a;
+  --line:#e1e5e6;
+  --teal:#0d5c6e;           /* deep international-finance teal */
+  --teal-soft:#e6f0f2;
+  --serif:"Newsreader", Georgia, serif;
+  --sans:"Inter", -apple-system, sans-serif;
+  --mono:"IBM Plex Mono", monospace;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+::selection{background:var(--teal-soft)}
+
+/* ---------- nav ---------- */
+nav{position:sticky;top:0;z-index:50;background:rgba(251,252,252,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav-inner{max-width:1060px;margin:0 auto;padding:0 24px;height:60px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.nav-name{font-family:var(--serif);font-weight:600;font-size:1.1rem;text-decoration:none;letter-spacing:.01em;white-space:nowrap}
+.nav-links{display:flex;gap:28px;list-style:none}
+.nav-links a{font-size:.85rem;font-weight:500;text-decoration:none;color:var(--gray);letter-spacing:.02em;transition:color .15s}
+.nav-links a:hover,.nav-links a:focus-visible{color:var(--teal)}
+a:focus-visible{outline:2px solid var(--teal);outline-offset:3px;border-radius:2px}
+
+/* ---------- hero ---------- */
+header{max-width:1060px;margin:0 auto;padding:72px 24px 64px;display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center}
+h1{font-family:var(--serif);font-weight:500;font-size:clamp(2.3rem,5.5vw,3.6rem);line-height:1.08;letter-spacing:-.01em;margin-bottom:20px}
+.hero-sub{font-size:1.06rem;color:var(--gray);max-width:46ch;margin-bottom:14px}
+.hero-fields{font-family:var(--serif);font-style:italic;font-size:1.15rem;margin-bottom:30px}
+.hero-actions{display:flex;gap:14px;flex-wrap:wrap}
+.btn{display:inline-block;text-decoration:none;font-size:.85rem;font-weight:600;padding:11px 22px;border-radius:3px;letter-spacing:.02em;transition:all .15s}
+.btn-primary{background:var(--ink);color:var(--paper);border:1px solid var(--ink)}
+.btn-primary:hover{background:var(--teal);border-color:var(--teal)}
+.btn-ghost{border:1px solid var(--line);color:var(--ink)}
+.btn-ghost:hover{border-color:var(--teal);color:var(--teal)}
+
+/* series figure — the signature */
+.series-fig svg{width:100%;height:auto;display:block}
+.s-axis{stroke:var(--line);stroke-width:1.5}
+.s-line{fill:none;stroke-width:2;stroke-linecap:round;stroke-dasharray:600;stroke-dashoffset:600;animation:trace 1.6s ease forwards}
+.s-line.a{stroke:var(--teal)}
+.s-line.b{stroke:#9fb8bf;animation-delay:.2s}
+.s-line.c{stroke:#d3dedfa8;animation-delay:.4s}
+.s-forecast{fill:none;stroke:var(--teal);stroke-width:2;stroke-dasharray:5 6;opacity:0;animation:appear .6s ease 1.5s forwards}
+.s-label{font-family:var(--mono);font-size:11px;fill:var(--gray);letter-spacing:.08em}
+@keyframes trace{to{stroke-dashoffset:0}}
+@keyframes appear{to{opacity:1}}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .s-line{animation:none;stroke-dashoffset:0}
+  .s-forecast{animation:none;opacity:1}
+}
+
+/* ---------- sections ---------- */
+section{max-width:1060px;margin:0 auto;padding:56px 24px;border-top:1px solid var(--line)}
+h2{font-family:var(--serif);font-weight:500;font-size:1.9rem;letter-spacing:-.01em;margin-bottom:36px}
+
+/* ---------- research ---------- */
+.pub-group{margin-bottom:44px}
+.pub-group:last-child{margin-bottom:0}
+h3.pub-group-title{font-family:var(--mono);font-size:.72rem;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:var(--teal);margin-bottom:8px;padding-bottom:10px;border-bottom:2px solid var(--ink)}
+.pub{padding:22px 0;border-bottom:1px solid var(--line)}
+.pub-title{font-family:var(--serif);font-size:1.18rem;font-weight:500;line-height:1.35;margin-bottom:5px}
+.pub-title a{text-decoration:none;background-image:linear-gradient(var(--teal),var(--teal));background-size:0% 1px;background-repeat:no-repeat;background-position:0 100%;transition:background-size .25s}
+.pub-title a:hover{color:var(--teal);background-size:100% 1px}
+.pub-meta{font-size:.88rem;color:var(--gray);margin-bottom:4px}
+.pub-meta em{font-style:italic}
+.pub-meta a{color:var(--gray)}
+.pub-meta a:hover{color:var(--teal)}
+.pub-status{display:inline-block;font-family:var(--mono);font-size:.68rem;letter-spacing:.06em;color:var(--teal);background:var(--teal-soft);padding:2px 8px;border-radius:2px;margin-left:6px;white-space:nowrap;vertical-align:middle}
+.pub-links{font-size:.82rem;margin-top:2px}
+.pub-links a{color:var(--teal);text-decoration:none;font-weight:500;margin-right:14px}
+.pub-links a:hover{text-decoration:underline;text-underline-offset:2px}
+details.abs{margin-top:8px}
+details.abs summary{font-family:var(--mono);font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--gray);cursor:pointer;list-style:none;display:inline-flex;align-items:center;gap:6px}
+details.abs summary::-webkit-details-marker{display:none}
+details.abs summary::before{content:"+";font-size:.9rem;color:var(--teal)}
+details.abs[open] summary::before{content:"−"}
+details.abs summary:hover{color:var(--teal)}
+details.abs p{font-size:.9rem;color:var(--gray);max-width:72ch;margin-top:8px;padding-left:14px;border-left:2px solid var(--teal-soft)}
+
+/* ---------- teaching ---------- */
+.course{padding:14px 0;border-bottom:1px solid var(--line);display:flex;gap:18px;align-items:baseline}
+.course:last-child{border-bottom:none}
+.course-code{font-family:var(--mono);font-size:.8rem;color:var(--teal);white-space:nowrap;min-width:74px}
+.course-level{font-family:var(--mono);font-size:.72rem;color:var(--gray);margin-left:auto;white-space:nowrap}
+.teach-note{font-size:.9rem;color:var(--gray);margin-top:20px}
+
+/* ---------- footer ---------- */
+footer{border-top:1px solid var(--line);margin-top:40px}
+.foot-inner{max-width:1060px;margin:0 auto;padding:48px 24px;display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:20px}
+.foot-inner a{color:var(--gray);font-size:.85rem;text-decoration:none}
+.foot-inner a:hover{color:var(--teal)}
+.foot-name{font-family:var(--serif);font-size:1.05rem;color:var(--ink)}
+
+@media (max-width:800px){
+  header{grid-template-columns:1fr;padding-top:48px}
+  .series-fig{max-width:420px;margin:0 auto}
+  .nav-links{gap:16px}
+  .course-level{display:none}
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <a class="nav-name" href="#top">Ayse Kabukcuoglu Dur</a>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#research">Research</a></li>
+      <li><a href="#teaching">Teaching</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header id="top">
+  <div>
+    <h1>Ayse Kabukcuoglu Dur</h1>
+    <p class="hero-sub" id="about">Associate Professor, North Carolina State University</p>
+    <p class="hero-fields">Macroeconomics · International finance · Forecasting</p>
+    <div class="hero-actions">
+      <a class="btn btn-primary" href="http://www.aysedur.com/uploads/1/0/1/8/10189079/aysedur_cv-23.pdf">Curriculum Vitae</a>
+      <a class="btn btn-ghost" href="mailto:ayse.z.dur@ncsu.edu">ayse.z.dur@ncsu.edu</a>
+    </div>
+  </div>
+  <figure class="series-fig" aria-hidden="true">
+    <svg viewBox="0 0 360 280" xmlns="http://www.w3.org/2000/svg">
+      <!-- axes -->
+      <line class="s-axis" x1="30" y1="20" x2="30" y2="240"/>
+      <line class="s-axis" x1="30" y1="240" x2="340" y2="240"/>
+      <!-- historical series -->
+      <path class="s-line c" d="M30 190 C 60 200, 80 150, 110 160 S 160 120, 190 135 S 240 90, 260 105"/>
+      <path class="s-line b" d="M30 210 C 60 180, 90 195, 115 170 S 165 155, 195 150 S 245 120, 260 125"/>
+      <path class="s-line a" d="M30 170 C 65 150, 90 175, 120 145 S 170 100, 200 115 S 245 80, 260 88"/>
+      <!-- forecast region -->
+      <line class="s-axis" x1="260" y1="20" x2="260" y2="240" stroke-dasharray="3 5"/>
+      <path class="s-forecast" d="M260 88 C 285 78, 310 74, 338 70"/>
+      <text class="s-label" x="268" y="34">FORECAST</text>
+      <text class="s-label" x="36" y="34">π</text>
+      <text class="s-label" x="318" y="256">t</text>
+    </svg>
+  </figure>
+</header>
+
+<section id="research">
+  <h2>Research</h2>
+
+  <div class="pub-group">
+    <h3 class="pub-group-title">Working Papers &amp; Work in Progress</h3>
+
+    <article class="pub">
+      <p class="pub-title"><a href="http://www.aysedur.com/uploads/1/0/1/8/10189079/fdi_and_uncertainty-4.pdf">Policy Uncertainty and Foreign Investors' Entry Mode Choice: Greenfield vs. Cross-Border M&amp;A</a><span class="pub-status">R&amp;R (2nd round) · J. of International Economics</span></p>
+      <p class="pub-meta">with <a href="https://www.holycross.edu/academics/people/ivan-kandilov">Ivan Kandilov</a> and <a href="https://aslileblebicioglu.weebly.com/">Asli Leblebicioglu</a></p>
+      <details class="abs"><summary>Abstract</summary>
+        <p>This paper studies how economic policy uncertainty across U.S. states affects foreign investment. When uncertainty rises, multinational firms shift from building new facilities (greenfield investment) to buying existing businesses (mergers and acquisitions) — except when uncertainty is extremely high, which depresses both. Our results are based on novel, detailed firm-level data from 2005–2019. The effects are strongest in industries where sunk costs are high and in states with greater bureaucratic hurdles. Firms' previous investment experience in a given state and investment mode also drives their decisions in the face of uncertainty. The study highlights how uncertainty shapes not just the level, but also the mode, of foreign direct investment.</p>
+      </details>
+    </article>
+
+    <article class="pub">
+      <p class="pub-title"><a href="http://www.aysedur.com/uploads/1/0/1/8/10189079/european_inflation_v_2__7_.pdf">Euro Area Inflation and Unemployment: Phillips Curve and Forecasting</a><span class="pub-status">submitted</span></p>
+      <p class="pub-meta">with <a href="https://sites.google.com/view/emrehanaktug/home">Emrehan Aktug</a> and <a href="https://sites.google.com/site/bhattaraisaroj/">Saroj Bhattarai</a></p>
+      <details class="abs"><summary>Abstract</summary>
+        <p>An important relationship in macroeconomics is the Phillips curve, capturing the trade-off between unemployment and inflation. We examine inflation and unemployment dynamics in the Euro Area, focusing on the challenges that arise when trying to estimate this relationship using standard methods. A common problem is that changes in inflation and unemployment often happen alongside shifts in monetary policy, which makes it hard to capture their true relationship. To address this issue, we use U.S. monetary policy shocks as an instrument to isolate external shocks to the Euro Area in a panel local projection framework. This approach reveals a clear and robust trade-off between inflation and unemployment. Importantly, we find no evidence that this relationship has changed in the period following the COVID-19 pandemic. In addition, we introduce new panel models for forecasting inflation using data from 17 Euro Area countries. We show that this approach produces more accurate forecasts — one year ahead or longer — than the common practice of modeling each country on its own.</p>
+      </details>
+    </article>
+
+    <article class="pub">
+      <p class="pub-title"><a href="http://www.aysedur.com/uploads/1/0/1/8/10189079/chinese_inflation-30.pdf">Measuring and Forecasting Inflation in China with Disaggregated Price Data</a><span class="pub-status">submitted</span></p>
+      <p class="pub-meta">with <a href="https://cals.ncsu.edu/agricultural-and-resource-economics/people/barry-goodwin/">Barry Goodwin</a> and Zhongyuan You</p>
+      <details class="abs"><summary>Abstract</summary>
+        <p>Forecasting inflation is essential for setting sound economic policy, but it is notoriously difficult — especially in fast-changing economies like China. In this paper, we explore the challenges of predicting inflation in China, where data limitations, sectoral variation, and structural shifts complicate the task. We document that the unobserved components model proposed by Stock and Watson (2015) can help forecast Chinese inflation.</p>
+      </details>
+    </article>
+
+    <article class="pub">
+      <p class="pub-title"><a href="http://www.aysedur.com/uploads/1/0/1/8/10189079/surname__10_.pdf">The 1934 Turkish Surname Law as an Early Application of Matching Theory</a><span class="pub-status">submitted</span></p>
+      <p class="pub-meta">with <a href="https://sites.google.com/site/umutdur/">Umut Dur</a></p>
+      <details class="abs"><summary>Abstract</summary>
+        <p>Our analysis reframes the Surname Law not only as a nation-building reform but also as a natural experiment in early matching design, yielding lessons for contemporary allocation problems involving priority classes.</p>
+      </details>
+    </article>
+
+    <article class="pub">
+      <p class="pub-title">Policy Uncertainty and Foreign Investment: State-Level Analysis<span class="pub-status">in progress</span></p>
+      <p class="pub-meta">with <a href="https://www.holycross.edu/academics/people/ivan-kandilov">Ivan Kandilov</a> and <a href="https://aslileblebicioglu.weebly.com/">Asli Leblebicioglu</a></p>
+      <details class="abs"><summary>Abstract</summary>
+        <p>We study the short- and long-term impacts of policy uncertainty across U.S. states on inbound foreign investment. Leveraging granular data on cross-border M&amp;As and greenfield investment over a 15-year period, we demonstrate that higher policy uncertainty leads to a decline in greenfield investment, but a rise in the incidence of M&amp;As. Investors also pursue smaller deals to preserve flexibility. We compare our results against those from our firm-level analysis in Dur, Kandilov, and Leblebicioglu (2025).</p>
+      </details>
+    </article>
+
+    <article class="pub">
+      <p class="pub-title">Credit and Exchange Rates<span class="pub-status">in progress</span></p>
+      <p class="pub-meta">with <a href="https://sites.google.com/site/bhattaraisaroj/">Saroj Bhattarai</a></p>
+      <details class="abs"><summary>Abstract</summary>
+        <p>We propose nominal credit as a new fundamental to explain nominal exchange rate movements. We first show that for various countries, higher credit today is robustly correlated with future exchange rate depreciation against the US dollar. In a formal econometric exercise, we next find that including credit in the empirical model improves both in-sample and out-of-sample fit substantially. We present a dynamic equilibrium open economy model that rationalizes these empirical findings.</p>
+      </details>
+    </article>
+
+    <article class="pub">
+      <p class="pub-title">Forecasting with Inflation Components<span class="pub-status">in progress</span></p>
+      <p class="pub-meta">with Andrew Glover</p>
+    </article>
+
+    <article class="pub">
+      <p class="pub-title">Sudden Stops and Misallocation<span class="pub-status">in progress</span></p>
+      <p class="pub-meta">with Sevcan Yesiltas</p>
+    </article>
+  </div>
+
+  <div class="pub-group">
+    <h3 class="pub-group-title">Publications</h3>
+
+    <article class="pub">
+      <p class="pub-title"><a href="http://www.aysedur.com/uploads/1/0/1/8/10189079/akjr_project__1_.pdf">Uninsured Income Risk and the Welfare Effects of Reducing Global Imbalances</a></p>
+      <p class="pub-meta">with <a href="https://andyecon.weebly.com/">Andy Glover</a> and <a href="http://sites.google.com/site/jacekrothert/">Jacek Rothert</a> · <em>European Economic Review</em> (2025)</p>
+      <details class="abs"><summary>Abstract</summary>
+        <p>This paper presents an alternative to tariff-based strategies for addressing the United States' persistent trade and financial imbalances. We show that modest subsidies to encourage household savings can fully eliminate trade and foreign asset imbalances — while also boosting wages, reducing inequality, and improving global welfare.</p>
+      </details>
+    </article>
+
+    <article class="pub">
+      <p class="pub-title"><a href="http://www.aysedur.com/uploads/1/0/1/8/10189079/train_project.pdf">Seat Allocation Problem in Public Transportation</a></p>
+      <p class="pub-meta">with Oguz Afacan and <a href="https://sites.google.com/site/umutdur/">Umut Dur</a> · <em>The Scandinavian Journal of Economics</em> (2025)</p>
+      <details class="abs"><summary>Abstract</summary>
+        <p>Passengers often care not only about which seat they receive, but also who they sit near and the environment they'll be in — preferences shaped by comfort, convenience, and social factors. Transportation systems and institutions also impose seating rules, such as for health, supervision, or compatibility. Unstructured systems like Southwest Airlines' open boarding can create inefficiencies and discomfort by ignoring these layered preferences. We propose an algorithm that provides a structured, rules-based assignment mechanism that reflects real-world constraints. It honors early reservations, supports group seating, and enforces institutional restrictions — offering a coordinated, policy-compliant, and behaviorally informed alternative to ad hoc arrangements.</p>
+      </details>
+    </article>
+
+    <article class="pub">
+      <p class="pub-title"><a href="http://www.aysedur.com/uploads/1/0/1/8/10189079/gti_march2020_compecon.pdf">A Generalized Time Iteration Method for Solving Dynamic Optimization Problems with Occasionally Binding Constraints</a></p>
+      <p class="pub-meta">with <a href="https://sites.google.com/view/emgeconomics/english">Enrique Martinez-Garcia</a> · <em>Computational Economics</em> (2021)</p>
+      <p class="pub-links"><a href="http://www.aysedur.com/uploads/1/0/1/8/10189079/gti_codes.zip">MATLAB programs</a></p>
+      <details class="abs"><summary>Abstract</summary>
+        <p>We introduce a new computational method called Generalized Time Iteration (GTI) to solve economic models which include constraints that can be active only occasionally (e.g. households' borrowing constraints, or firms' investment constraints). The GTI method simplifies the process of finding solutions to these models, offering faster results compared to traditional techniques.</p>
+      </details>
+    </article>
+
+    <article class="pub">
+      <p class="pub-title"><a href="http://www.aysedur.com/uploads/1/0/1/8/10189079/mindthegapjedc.pdf">Mind the Gap! — A Monetarist View of the Open-Economy Phillips Curve</a></p>
+      <p class="pub-meta">with <a href="https://sites.google.com/view/emgeconomics/english">Enrique Martinez-Garcia</a> · <em>Journal of Economic Dynamics and Control</em> (2020)</p>
+      <p class="pub-links"><a href="http://www.aysedur.com/uploads/1/0/1/8/10189079/mindthegap_jedcappendix.pdf">Appendix</a></p>
+      <details class="abs"><summary>Abstract</summary>
+        <p>We examine how global economic factors influence domestic inflation. We develop a theoretical model that integrates money and credit markets into an open-economy New Keynesian framework, demonstrating that global liquidity — measured by indicators like G7 average credit and money supply growth — can serve as effective proxies for global economic slack. Using 50 years of U.S. data, our empirical analysis reveals that these global liquidity measures significantly outperform domestic indicators in forecasting inflation, particularly since the mid-1980s. This suggests that in an increasingly interconnected global economy, domestic inflation is more closely tied to international financial conditions than previously understood.</p>
+      </details>
+    </article>
+
+    <article class="pub">
+      <p class="pub-title"><a href="http://www.aysedur.com/uploads/1/0/1/8/10189079/turkey_ca_deficit_ei.21_feb6.pdf">The Turkish Current Account Deficit</a></p>
+      <p class="pub-meta">with <a href="http://abbasoglu.weebly.com/">Osman Furkan Abbasoğlu</a> and <a href="https://www.marshall.usc.edu/personnel/806">Ayşe Imrohoroğlu</a> · <em>Economic Inquiry</em> (2019)</p>
+      <details class="abs"><summary>Abstract</summary>
+        <p>We study whether Turkey's large current account deficits, particularly in 2011 and 2015, can be considered optimal. We use a theoretical framework that relates a country's borrowing behavior to its expected national income growth relative to the world. Our findings show that Turkey's 2015 deficit may be justified if its economy continues to grow as in the past or as forecasted by experts. However, the 2011 deficit appears excessive unless exceptionally high growth continues. We also simulate potential sudden stops, showing how such events could severely constrain consumption and disrupt economic stability.</p>
+      </details>
+    </article>
+
+    <article class="pub">
+      <p class="pub-title"><a href="http://www.aysedur.com/uploads/1/0/1/8/10189079/spatialmodel20november.jedc.pdf">Inflation as a Global Phenomenon — Some Implications for Inflation Modeling and Forecasting</a></p>
+      <p class="pub-meta">with <a href="https://sites.google.com/view/emgeconomics/english">Enrique Martinez-Garcia</a> · <em>Journal of Economic Dynamics and Control</em> (2018)</p>
+      <p class="pub-links"><a href="http://www.aysedur.com/uploads/1/0/1/8/10189079/spatialmodel20november.onlineappendix.jedc.pdf">Appendix</a></p>
+      <details class="abs"><summary>Abstract</summary>
+        <p>We provide a theoretical framework for how inflation in one country is influenced by economic conditions in others. Using data from 14 advanced countries, we show that incorporating global economic factors into inflation forecasting models significantly improves accuracy compared to relying on domestic indicators alone. These findings suggest that inflation is increasingly driven by international forces, underscoring the need for policymakers to monitor global trends — not just local ones — when setting economic policy.</p>
+      </details>
+    </article>
+
+    <article class="pub">
+      <p class="pub-title"><a href="https://www.sciencedirect.com/science/article/abs/pii/S016518891730204X">The Winners and Losers of Tax Reform: An Assessment under Financial Integration</a></p>
+      <p class="pub-meta"><em>Journal of Economic Dynamics and Control</em> (2017)</p>
+      <details class="abs"><summary>Abstract</summary>
+        <p>This paper examines the effects of reducing or eliminating the capital income tax. Using a heterogeneous-household model with two countries, I find that a capital income tax cut leads to unintended consequences despite stimulating large capital investment funded by the world: the reforming country experiences reduced household wealth and increased inequality, especially harming lower-income individuals. Conversely, the other country benefits, particularly its poorer citizens. This suggests that such unilateral tax reforms can have complex and uneven impacts, potentially disadvantageous to the majority in the reforming nation while benefiting others abroad.</p>
+      </details>
+    </article>
+  </div>
+
+  <div class="pub-group">
+    <h3 class="pub-group-title">Book Chapters</h3>
+    <article class="pub">
+      <p class="pub-title"><a href="http://www.aysedur.com/uploads/1/0/1/8/10189079/newzealand_draft_april2017.pdf">Exploring the Nexus between Inflation and Globalization under Inflation Targeting through the Lens of New Zealand's Experience</a></p>
+      <p class="pub-meta">with <a href="https://sites.google.com/view/emgeconomics/english">Enrique Martinez-Garcia</a> and <a href="https://faculty.ozyegin.edu.tr/mehmetas/">Mehmet Ali Soytaş</a> · In <em>Current Approaches in Economics Studies</em>, Chapter V, pp. 55–57, Ed. H. Goksu. SRA Academic Publishing (2017)</p>
+    </article>
+  </div>
+</section>
+
+<section id="teaching">
+  <h2>Teaching</h2>
+  <h3 class="pub-group-title" style="margin-bottom:8px">North Carolina State University</h3>
+  <div class="course"><span class="course-code">ECG 705</span><span>Macroeconomics II</span><span class="course-level">PH.D.</span></div>
+  <div class="course"><span class="course-code">EC 499</span><span>International Finance</span><span class="course-level">UNDERGRADUATE</span></div>
+  <p class="teach-note">All course material is posted on Moodle.</p>
+</section>
+
+<footer>
+  <div class="foot-inner">
+    <span class="foot-name">Ayse Kabukcuoglu Dur</span>
+    <a href="mailto:ayse.z.dur@ncsu.edu">ayse.z.dur@ncsu.edu</a>
+    <a href="http://www.aysedur.com/uploads/1/0/1/8/10189079/aysedur_cv-23.pdf">CV (PDF)</a>
+  </div>
+</footer>
+
+</body>
+</html>
